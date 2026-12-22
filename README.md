@@ -20,8 +20,8 @@ I tinker with everything under the tech umbrella: **game dev, VR, 3D modeling & 
 
 - 🎮 **[Demersus][demersus]**: a first-person atmospheric walking sim about alcohol addiction, made by two people (me and [Jakub](https://jakubklimczak.pl/))
   - 🥇 **Best Game Audio** at **ZTGK 2026**, plus a nomination for **SGF 2026** (Student Games Festival)
-  - 📈 Self-published and free on [Steam][demersus] / [itch.io][itch]: **12k+ library adds, 95% positive reviews, 210k+ impressions**
-- 🖨️ **[MakerWorld](https://www.erykdarnowski.pl/sm?mw)** 3D models with **3.3M+ impressions, 110k+ views, 1.9k+ prints**
+  - 📈 Self-published and free on [Steam][demersus] / [itch.io][itch]: **16k+ library adds, 96% positive reviews, 220k+ impressions**
+- 🖨️ **[MakerWorld](https://www.erykdarnowski.pl/sm?mw)** 3D models with **3.5M+ impressions, 125k+ views, 2.2k+ prints**
 - 🧩 Contributor to **[Return YouTube Dislike](https://github.com/Anarios/return-youtube-dislike)**, which has 5M+ users
 - 🎓 Academic scholarships throughout Technical School and University
 - 🚁 EU-certified drone pilot (A1 / A3), flying both cinematic and FPV
