@@ -26,7 +26,7 @@ I tinker with everything under the tech umbrella: **game dev, VR, 3D modeling & 
 - 🎓 Academic scholarships throughout Technical School and University
 - 🚁 EU-certified drone pilot (A1 / A3), flying both cinematic and FPV
 
-<sub>*Stats as of 21/11/2026*</sub>
+<sub>*Stats as of 22/12/2026*</sub>
 
 ## 💻 How I work
 
