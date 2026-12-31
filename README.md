@@ -20,8 +20,8 @@ I tinker with everything under the tech umbrella: **game dev, VR, 3D modeling & 
 
 - 🎮 **[Demersus][demersus]**: a first-person atmospheric walking sim about alcohol addiction, made by two people (me and [Jakub](https://jakubklimczak.pl/))
   - 🥇 **Best Game Audio** at **ZTGK 2026**, plus a nomination for **SGF 2026** (Student Games Festival)
-  - 📈 Self-published and free on [Steam][demersus] / [itch.io][itch]: **16k+ library adds, 96% positive reviews, 220k+ impressions**
-- 🖨️ **[MakerWorld](https://www.erykdarnowski.pl/sm?mw)** 3D models with **3.5M+ impressions, 125k+ views, 2.2k+ prints**
+  - 📈 Self-published and free on [Steam][demersus] / [itch.io][itch]: **<!--stat:demersus.libraries-->17k<!--/stat-->+ library adds, <!--stat:demersus.positive-->96%<!--/stat--> positive reviews, <!--stat:demersus.impressions-->222k<!--/stat-->+ impressions**
+- 🖨️ **[MakerWorld](https://www.erykdarnowski.pl/sm?mw)** 3D models with **<!--stat:makerworld.impressions-->3.6M<!--/stat-->+ impressions, <!--stat:makerworld.views-->134k<!--/stat-->+ views, <!--stat:makerworld.prints-->2.3k<!--/stat-->+ prints**
 - 🪶 **[MyMickiewicz](https://github.com/mymickiewicz)**: teaching AI to write and talk like the Polish poet Adam Mickiewicz
   - 🧠 A tiny GPT trained from scratch, plus a fine-tuned **Bielik-11B**
   - 🗣️ A [voice chat](https://github.com/mymickiewicz/chat) with his animated portrait, running entirely on my own computer
@@ -29,7 +29,7 @@ I tinker with everything under the tech umbrella: **game dev, VR, 3D modeling & 
 - 🚁 EU-certified drone pilot (A1 / A3), flying both cinematic and FPV
 - 🎓 Academic scholarships throughout Technical School and University
 
-<sub>*Stats as of 22/12/2026*</sub>
+<sub>*Stats as of <!--stat:asOf-->31/12/2026<!--/stat-->*</sub>
 
 ## 💻 How I work
 
